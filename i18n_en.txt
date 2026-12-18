@@ -1,0 +1,167 @@
+市场	Market
+图鉴	Codex
+帮助	Help
+存档	Save
+读档	Load
+EN	中文
+第%d天 %s	Day %d %s
+春	Spring
+夏	Summer
+秋	Autumn
+冬	Winter
+买到 	Bought 
+全	All
+搜索	Search
+关闭	Close
+知道了	Got it
+买入（便宜优先）	Buy (cheapest first)
+卖出（价高优先）	Sell (highest first)
+买羊%s %d/基%d	Buy sheep %s %d/base%d
+买饲料%d %d/日	Feed tier %d  %d/day
+买地 %d	Buy land %d
+卖羊%s %d/基%d (持%d)	Sell sheep %s %d/base%d (own%d)
+卖毛%s %d (%d)	Sell wool %s %d (%d)
+暂无可卖	Nothing to sell yet
+📰 市场消息	📰 Market News
+持%d	Own %d
+接受	Accept
+忽略	Decline
+奇遇！神秘商人高价收购 %s 品阶羊 x%d，单价 %.0f（市价%.1f倍）。接受？	Mystery merchant offers %s-tier sheep x%d @ %.0f each (%.1fx market). Accept?
+奇遇！毛商高价收购 %s 羊毛 x%d，单价 %.0f。接受？	Wool merchant offers %s wool x%d @ %.0f each. Accept?
+羊毛图鉴	Sheep Codex
+已解锁 %d / %d	Unlocked %d / %d
+？？？	???
+购买	Buy
+拥有该品种的羊后解锁介绍。	Own this breed to unlock its story.
+普通	Common
+优良	Fine
+稀有	Rare
+传奇	Legendary
+白绵羊	White Sheep
+灰绵羊	Grey Sheep
+米白绵羊	Ivory Sheep
+奶油绵羊	Cream Sheep
+淡黄绵羊	Pale Yellow Sheep
+灰白绵羊	Grey-White Sheep
+浅棕绵羊	Light Brown Sheep
+脏白绵羊	Dirty White Sheep
+黑斑绵羊	Black-Spotted Sheep
+灰褐绵羊	Grey-Brown Sheep
+米黄绵羊	Beige Sheep
+乳白绵羊	Milk-White Sheep
+烟灰绵羊	Ash Sheep
+浅咖绵羊	Light Mocha Sheep
+白斑绵羊	White-Patched Sheep
+暖白绵羊	Warm White Sheep
+黑脸羊	Blackface
+黄脸羊	Tan-Face Sheep
+蓝面羊	Blue-Faced Sheep
+棕绵羊	Brown Sheep
+灰棕羊	Grey-Brown Sheep
+红棕羊	Red-Brown Sheep
+黑白花	Black-White Piebald
+黄褐羊	Yellow-Brown Sheep
+深灰羊	Dark Grey Sheep
+肉桂羊	Cinnamon Sheep
+驼色羊	Camel Sheep
+黑腿羊	Black-Legged Sheep
+棕腿羊	Brown-Legged Sheep
+灰脸羊	Grey-Faced Sheep
+褐背羊	Brown-Backed Sheep
+奶咖羊	Milk-Coffee Sheep
+棕卷羊	Brown Curly
+银灰羊	Silver-Grey Sheep
+蓝白绵羊	Blue-White Sheep
+深褐羊	Dark Brown Sheep
+紫灰羊	Purple-Grey Sheep
+金棕羊	Golden-Brown Sheep
+黑褐羊	Black-Brown Sheep
+栗色羊	Chestnut Sheep
+灰蓝羊	Grey-Blue Sheep
+深紫羊	Deep Purple Sheep
+红褐羊	Russet Sheep
+墨绿羊	Ink-Green Sheep
+深棕羊	Deep Brown Sheep
+银白绵羊	Silver-White Sheep
+炭灰羊	Charcoal Sheep
+酱色羊	Sauce-Brown Sheep
+安哥拉长毛	Angora Longwool
+金色羊	Golden Sheep
+大角羊	Big-Horn Sheep
+雪白卷羊	Snow-White Curly
+黑紫羊	Black-Purple Sheep
+白弯角羊	White Curled-Horn
+黑角金毛	Black-Horned Golden
+长毛金羊	Golden Longwool
+螺旋角羊	Spiral-Horn Sheep
+雪盲白羊	Snow-Blind White
+黑长毛羊	Black Longwool
+紫长毛羊	Purple Longwool
+金角羊	Golden-Horn Sheep
+白长毛角	White Longwool-Horn
+黑金羊	Black-Gold Sheep
+银长毛羊	Silver Longwool
+牧场的老面孔，温吞吞地蹭你的裤脚。	The farm's old regular, nuzzles your pants.
+爱睡懒觉，毛里总藏着三叶草。	Sleeps through everything; clovers hidden in wool.
+毛色像刚烤好的面包，闻着就饿了。	Coat like fresh-baked bread; smells edible.
+据说它的毛可以拿来裱花。	Its wool reportedly good for frosting.
+黄昏时分最能伪装成一朵云。	At dusk, perfectly disguised as a cloud.
+总在换毛季和你玩失踪。	Plays hide-and-seek every shedding season.
+喜欢靠树站着，假装自己是一棵树。	Stands by trees pretending to be one.
+打滚爱好者，干净是别人的事。	Roll enthusiast; cleanliness is someone else's job.
+身上的斑点像被谁弹了墨汁。	Spots like someone flicked ink at it.
+走起路来像一团移动的云灰。	Walks like a moving dust cloud.
+羊毛里混了点麦香。	A hint of wheat scent in the wool.
+小羊群里最白的那个，骄傲。	The whitest lamb, very proud.
+刚剪完毛有点自闭。	A bit sulky right after shearing.
+爱在咖啡渣堆里打滚（不是）。	Loves rolling in coffee grounds (not really).
+白斑位置每次都变，神秘。	White patch moves location every time. Mysterious.
+冬天抱起来像个小暖炉。	Like a little heater in winter.
+黑脸是它的保护色，晚上省得找。	Black face is camouflage for night.
+脸像抹了柠檬，酸酸甜甜。	Lemon-yellow face, sweet and sour.
+蓝面品种，贵族气质（自封的）。	Blue-faced breed, self-proclaimed nobility.
+一身棕，像行走的太妃糖。	All brown, like a walking toffee.
+性格温和，就是有点社恐。	Gentle, a little shy.
+毛色红得发亮，晒过太阳的味道。	Red and shiny, smells like sun.
+穿奶牛配色的羊，串味了。	Cow-colored sheep, wrong species entirely.
+秋叶色，落叶季最佳伪装。	Autumn-leaf color, best disguise in fall.
+乌云本云，内心有点闷。	A cumulus cloud with feelings.
+自带肉桂味（心理作用）。	Cinnamon-scented (placebo).
+沙漠旅行团荣誉团员。	Honorary member of the desert tour group.
+穿了黑丝袜，时尚单品。	Wearing black stockings, fashion statement.
+腿部保养得很好。	Legs well-groomed.
+脸色有点差，没睡好。	Looks tired; didn't sleep well.
+背影像披了一件小斗篷。	Back view like a little cape.
+半糖去冰，它的标准配置。	Half sugar, less ice: its standard order.
+卷毛是天赋，不是烫的。	Curls are a talent, not a perm.
+毛色银灰，自带高级滤镜。	Silver-grey with a built-in filter.
+蓝白配，清新脱俗。	Blue-and-white, fresh and clean.
+沉稳，像一杯黑咖啡。	Steady like black coffee.
+紫色气质，不张扬但特别。	Purple class, never flashy.
+毛色金黄，阳光下会发光。	Golden fur that glows in sunlight.
+低调的奢华。	Quiet luxury.
+像一颗大栗子。	Like a big chestnut.
+雾蒙蒙的蓝灰，文艺范。	Misty blue-grey, artistic vibe.
+贵气外露，走路带风。	Old-money energy, walks with wind.
+热情似火（但怕热）。	Passionate, but hates the heat.
+毛色墨绿，森林系选手。	Ink-green, forest-core.
+稳重担当，羊群老大哥。	The flock's reliable big brother.
+银白如月，高冷。	Silver-white as the moon, aloof.
+烧过一样，硬核。	Burnt and tough, hardcore.
+酱香浓郁，越看越有味道。	Sauce-rich; better with age.
+长毛及地，打理费梳子。	Floor-length wool; expensive comb.
+传说中的金羊，锦鲤本鲤。	The legendary golden sheep, luck incarnate.
+角比头大，防御力拉满。	Horns bigger than the head, max defense.
+卷得像云朵，想摸。	Curled like a cloud, wants to be petted.
+黑紫稀有，夜里看不见。	Black-purple rare, invisible at night.
+弯角优雅，贵族S。	Curved horns, noble S-tier.
+金毛黑角，反差萌。	Golden wool, black horns, gap moe.
+金长毛，行走的财宝。	Golden longwool, walking treasure.
+角是螺旋的，像钻头。	Spiral horns like a drill bit.
+白到发光，自带柔光。	So white it glows, built-in soft light.
+黑长毛，酷盖本盖。	Black longwool, cool guy.
+紫长毛，梦幻联动。	Purple longwool, dreamy collab.
+金角大王（误）。	The Horn King (allegedly).
+长毛+角，稀有叠稀有。	Long wool plus horns, rare on rare.
+黑金配色，全场最贵。	Black-gold colorway, priciest of all.
+银长毛，月光骑士。	Silver longwool, the moon knight.

@@ -61,6 +61,7 @@ func _build_topbar() -> void:
 	_hbtn(hb, "帮助", UI.BROWN, _toggle_help)
 	_hbtn(hb, "存档", UI.BROWN, func(): Economy.save_game())
 	_hbtn(hb, "读档", UI.BROWN, func(): Economy.load_game(); _refresh())
+	_hbtn(hb, I18n.t("EN"), UI.BROWN, func(): I18n.toggle())
 
 func _toggle_panel() -> void:
 	var world := get_parent()
@@ -99,7 +100,7 @@ func _text(ctrl: Control, size: int, color: Color) -> void:
 func _refresh() -> void:
 	var sn := ["春", "夏", "秋", "冬"]
 	money_l.text = "%d" % int(Economy.money)
-	day_l.text = "第%d天 %s" % [Economy.day, sn[Economy.season()]]
+	day_l.text = I18n.t("第%d天 %s") % [Economy.day, I18n.t(sn[Economy.season()])]
 	if Economy.last_event != "":
 		event_l.text = Economy.last_event
 
@@ -133,7 +134,7 @@ func _show_bought(nm: String) -> void:
 		var cscr := load("res://scripts/codex.gd")
 		if ti >= 0 and idx >= 0 and idx < cscr.NAMES[ti].size():
 			cn = str(cscr.NAMES[ti][idx])
-	l.text = "买到 " + cn
+	l.text = I18n.t("买到 ") + I18n.t(cn)
 	l.add_theme_font_override("font", uifont)
 	l.add_theme_font_size_override("font_size", 18)
 	l.add_theme_color_override("font_color", UI.BROWN)
@@ -210,13 +211,13 @@ func _build_nav() -> void:
 	root.add_child(fr)
 	for f in ["全", "C", "B", "A", "S"]:
 		var fb := Button.new()
-		fb.text = f
+		fb.text = I18n.t(f)
 		UI.apply_btn(fb, UI.BROWN, uifont, 11, UI.CREAM)
 		var cap: String = f
 		fb.pressed.connect(func(): nav_filter = cap; _rebuild_nav())
 		fr.add_child(fb)
 	var le := LineEdit.new()
-	le.placeholder_text = "搜索"
+	le.placeholder_text = I18n.t("搜索")
 	le.add_theme_font_size_override("font_size", 12)
 	le.text_changed.connect(func(t): nav_search = t; _rebuild_nav())
 	root.add_child(le)
@@ -298,27 +299,17 @@ func _build_help() -> void:
 	vb.add_theme_constant_override("separation", 10)
 	help.add_child(vb)
 	var title := Label.new()
-	title.text = "🐑 玩法指南"
+	title.text = I18n.t("__HELP__")
 	_text(title, 26, UI.BROWN)
 	vb.add_child(title)
 	var body := Label.new()
-	body.text = """核心循环：放牧吃草 → 羊长毛/产羔 → 看行情卖羊(毛) → 换钱扩产。
-
-· 顶栏：金币 / 天数季节。按钮：市场、图鉴、帮助、存档、读档。
-· 市场面板：左买(羊/饲料/地)，右卖(羊/毛)，按价格排序。
-· 行情窗(右上)：C/B/A/S 四档价格+走势，低买高卖。
-· 行情每3秒跳动；新闻冲击价格；狂热期后可能泡沫破裂。
-· 每20天自动剪毛产羊毛；羊群随天数繁殖(受容量限制)。
-· 买地扩容量，升级牧区提容量与产出加成。
-· 图鉴：买到/拥有品种即解锁；集齐64品种有成就。
-· 成就：羊群/资产/牧区/图鉴里程碑发奖金。
-· 离线也结算(最多60天，收益80%)。"""
+	body.text = I18n.t("__HELP__")
 	body.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
 	body.custom_minimum_size = Vector2(632, 0)
 	_text(body, 15, UI.DARK)
 	vb.add_child(body)
 	var close := Button.new()
-	close.text = "知道了"
+	close.text = I18n.t("知道了")
 	close.custom_minimum_size = Vector2(96, 40)
 	UI.apply_btn(close, UI.GREEN, uifont, 16)
 	close.pressed.connect(_toggle_help)

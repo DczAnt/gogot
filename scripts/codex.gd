@@ -52,7 +52,7 @@ func _build() -> void:
 	var vb := VBoxContainer.new()
 	panel.add_child(vb)
 	var title := Label.new()
-	title.text = "羊毛图鉴"
+	title.text = I18n.t("羊毛图鉴")
 	title.add_theme_font_override("font", load("res://assets/fonts/kuaile.ttf"))
 	title.add_theme_font_size_override("font_size", 30)
 	title.add_theme_color_override("font_color", UI.BROWN)
@@ -95,7 +95,7 @@ func _refresh() -> void:
 		if unlocked:
 			owned += 1
 		grid.add_child(_card(b, unlocked))
-	prog_l.text = "已解锁 %d / %d" % [owned, breeds.size()]
+	prog_l.text = I18n.t("已解锁 %d / %d") % [owned, breeds.size()]
 
 func _card(b: Dictionary, unlocked: bool) -> Control:
 	var pc := PanelContainer.new()
@@ -133,19 +133,19 @@ func _card(b: Dictionary, unlocked: bool) -> Control:
 	mid_sp.size_flags_vertical = Control.SIZE_EXPAND_FILL
 	vb.add_child(mid_sp)
 	var nm := Label.new()
-	nm.text = b.cn if unlocked else "？？？"
+	nm.text = I18n.t(b.cn) if unlocked else I18n.t("？？？")
 	nm.add_theme_font_override("font", load("res://assets/fonts/kuaile.ttf"))
 	nm.add_theme_font_size_override("font_size", 14)
 	nm.add_theme_color_override("font_color", TIER_COLOR[b.ti])
 	vb.add_child(nm)
 	var tr := Label.new()
-	tr.text = TIER_NAME[b.ti]
+	tr.text = I18n.t(TIER_NAME[b.ti])
 	tr.add_theme_font_override("font", load("res://assets/fonts/kuaile.ttf"))
 	tr.add_theme_font_size_override("font_size", 11)
 	tr.add_theme_color_override("font_color", UI.BROWN)
 	vb.add_child(tr)
 	var fl := Label.new()
-	fl.text = FLAVOR[b.ti][b.i] if unlocked else "拥有该品种的羊后解锁介绍。"
+	fl.text = I18n.t(FLAVOR[b.ti][b.i]) if unlocked else I18n.t("拥有该品种的羊后解锁介绍。")
 	fl.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
 	fl.add_theme_font_override("font", load("res://assets/fonts/kuaile.ttf"))
 	fl.add_theme_font_size_override("font_size", 10)
@@ -153,7 +153,7 @@ func _card(b: Dictionary, unlocked: bool) -> Control:
 	vb.add_child(fl)
 	if unlocked:
 		var bb := Button.new()
-		bb.text = "购买"
+		bb.text = I18n.t("购买")
 		bb.custom_minimum_size = Vector2(0, 26)
 		var nm2: String = b.name
 		bb.pressed.connect(func(): Economy.buy_breed(nm2))

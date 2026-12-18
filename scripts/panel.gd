@@ -43,7 +43,7 @@ func _ready() -> void:
 	sell_v.add_theme_constant_override("separation", 6)
 	ssc.add_child(sell_v)
 	var close := Button.new()
-	close.text = "关闭"
+	close.text = I18n.t("关闭")
 	close.custom_minimum_size = Vector2(96, 36)
 	UI.apply_btn(close, UI.BROWN, uifont, 16)
 	close.pressed.connect(_toggle)
@@ -89,26 +89,26 @@ func _refresh() -> void:
 	# 买（升序）
 	var buy: Array = []
 	for ti in range(4):
-		buy.append({"t": "买羊%s %d/基%d" % ["CBAS"[ti], int(Economy.tier_price(ti)), int(Economy.BASE_SHEEP[ti])], "p": Economy.tier_price(ti), "cb": Economy.trade_tier.bind(ti, "buy", 1)})
+		buy.append({"t": I18n.t("买羊%s %d/基%d") % ["CBAS"[ti], int(Economy.tier_price(ti)), int(Economy.BASE_SHEEP[ti])], "p": Economy.tier_price(ti), "cb": Economy.trade_tier.bind(ti, "buy", 1)})
 	for ft in range(Economy.FEED_COST.size()):
-		buy.append({"t": "买饲料%d %d/日" % [ft, int(Economy.FEED_COST[ft])], "p": Economy.FEED_COST[ft], "cb": Economy.set_feed.bind(ft)})
-	buy.append({"t": "买地 %d" % int(500.0 * pow(1.6, float(Economy.pasture_tiers.size() - 1))), "p": 500.0 * pow(1.6, float(Economy.pasture_tiers.size() - 1)), "cb": Economy.buy_pasture})
+		buy.append({"t": I18n.t("买饲料%d %d/日") % [ft, int(Economy.FEED_COST[ft])], "p": Economy.FEED_COST[ft], "cb": Economy.set_feed.bind(ft)})
+	buy.append({"t": I18n.t("买地 %d") % int(500.0 * pow(1.6, float(Economy.pasture_tiers.size() - 1))), "p": 500.0 * pow(1.6, float(Economy.pasture_tiers.size() - 1)), "cb": Economy.buy_pasture})
 	buy.sort_custom(func(a, b): return float(a.p) < float(b.p))
-	_sec(buy_v, "买入（便宜优先）")
+	_sec(buy_v, I18n.t("买入（便宜优先）"))
 	for e in buy:
 		_row_btn(buy_v, e.t, UI.GREEN, e.cb)
 	# 卖（降序，仅有货）
 	var sell: Array = []
 	for ti in range(4):
 		if int(Economy.t_hold[ti]) > 0:
-			sell.append({"t": "卖羊%s %d/基%d (持%d)" % ["CBAS"[ti], int(Economy.tier_sell(ti)), int(Economy.BASE_SHEEP[ti]), int(Economy.t_hold[ti])], "p": Economy.tier_sell(ti), "cb": Economy.trade_tier.bind(ti, "sell", 1)})
+			sell.append({"t": I18n.t("卖羊%s %d/基%d (持%d)") % ["CBAS"[ti], int(Economy.tier_sell(ti)), int(Economy.BASE_SHEEP[ti]), int(Economy.t_hold[ti])], "p": Economy.tier_sell(ti), "cb": Economy.trade_tier.bind(ti, "sell", 1)})
 		var ws: float = Economy.wool_tier[ti] if ti < 3 else Economy.wool_silk
 		if ws >= 1.0:
-			sell.append({"t": "卖毛%s %d (%d)" % ["CBAS"[ti], int(Economy.wool_price(ti)), int(ws)], "p": Economy.wool_price(ti), "cb": Economy.trade_wool.bind(ti, "sell", 1)})
+			sell.append({"t": I18n.t("卖毛%s %d (%d)") % ["CBAS"[ti], int(Economy.wool_price(ti)), int(ws)], "p": Economy.wool_price(ti), "cb": Economy.trade_wool.bind(ti, "sell", 1)})
 	sell.sort_custom(func(a, b): return float(a.p) > float(b.p))
-	_sec(sell_v, "卖出（价高优先）")
+	_sec(sell_v, I18n.t("卖出（价高优先）"))
 	if sell.is_empty():
-		_row_btn(sell_v, "暂无可卖", UI.BROWN.darkened(0.3), func(): pass)
+		_row_btn(sell_v, I18n.t("暂无可卖"), UI.BROWN.darkened(0.3), func(): pass)
 	else:
 		for e in sell:
 			_row_btn(sell_v, e.t, UI.AMBER, e.cb)

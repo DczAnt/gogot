@@ -68,9 +68,9 @@ func _update_offer() -> void:
 	var o = Economy.offer
 	var tname := "CBAS"[int(o.ti)]
 	if o.kind == "sheep":
-		offer_l.text = "奇遇！神秘商人高价收购 %s 品阶羊 x%d，单价 %.0f（市价%.1f倍）。接受？" % [tname, int(o.qty), float(o.unit), float(o.unit) / maxf(1.0, Economy.tier_price(int(o.ti)))]
+		offer_l.text = I18n.t("奇遇！神秘商人高价收购 %s 品阶羊 x%d，单价 %.0f（市价%.1f倍）。接受？") % [tname, int(o.qty), float(o.unit), float(o.unit) / maxf(1.0, Economy.tier_price(int(o.ti)))]
 	else:
-		offer_l.text = "奇遇！毛商高价收购 %s 羊毛 x%d，单价 %.0f。接受？" % [tname, int(o.qty), float(o.unit)]
+		offer_l.text = I18n.t("奇遇！毛商高价收购 %s 羊毛 x%d，单价 %.0f。接受？") % [tname, int(o.qty), float(o.unit)]
 	offer_root.visible = true
 
 func _parch(alpha: float = 1.0) -> PanelContainer:
@@ -145,7 +145,7 @@ func _build() -> void:
 	nvb.size_flags_vertical = Control.SIZE_EXPAND_FILL
 	np.add_child(nvb)
 	var nt := Label.new()
-	nt.text = "📰 市场消息"
+	nt.text = I18n.t("📰 市场消息")
 	_txt(nt, 13, UI.BROWN)
 	nvb.add_child(nt)
 	var nsc := ScrollContainer.new()
@@ -222,8 +222,8 @@ func _build() -> void:
 	ovb.add_child(offer_l)
 	var ob := HBoxContainer.new()
 	ovb.add_child(ob)
-	_btn(ob, "接受", func(): Economy.accept_offer())
-	_btn(ob, "忽略", func(): Economy.dismiss_offer())
+	_btn(ob, I18n.t("接受"), func(): Economy.accept_offer())
+	_btn(ob, I18n.t("忽略"), func(): Economy.dismiss_offer())
 
 func _txt(c: Control, s: int, col: Color) -> void:
 	c.add_theme_font_override("font", uifont)
@@ -270,7 +270,7 @@ func _refresh() -> void:
 		var col := Color(0.85, 0.2, 0.2) if chg >= 0 else Color(0.2, 0.7, 0.3)
 		tier_plabels[ti].text = "%6.0f %s%+.1f%%" % [p, arrow, chg]
 		tier_plabels[ti].add_theme_color_override("font_color", col)
-		tier_hlabels[ti].text = "持%d" % int(Economy.t_hold[ti])
+		tier_hlabels[ti].text = I18n.t("持%d") % int(Economy.t_hold[ti])
 		tier_spark[ti].set_data(h, chg >= 0)
 	# 状态栏
 	var qu := [0, 0, 0, 0]

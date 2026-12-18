@@ -39,7 +39,9 @@
 
 ## Demo / 商店页
 
-- Windows Demo 包：`export/gogot-win-demo.zip`；网页版：`export/web/`（均不入库，发 itch/Release）；
+- **在线即玩（GitHub Pages）**：https://dczant.github.io/gogot-web/ （浏览器直接玩，仓库 `DczAnt/gogot-web`）；
+- **itch 页**：https://dongzhanfeng.itch.io/gogot-sheep-ranch （Win zip 43MB + Web zip 16MB，免费）；
+- Windows Demo 包：`export/gogot-win-demo.zip`；网页版：`export/web/`（均不入库）；
 - 商店页文案：`store/itch_page.md`（中/英，可复用到 B站/小红书）。
 
 ## 许可

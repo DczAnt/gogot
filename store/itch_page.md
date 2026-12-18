@@ -1,6 +1,9 @@
 # itch.io 商店页文案（gogot 牧场养羊）
 
 > 用途：itch.io 项目页填写；B站/小红书推广可截取复用。
+>
+> - 在线即玩：https://dczant.github.io/gogot-web/
+> - 已上架页：https://dongzhanfeng.itch.io/gogot-sheep-ranch
 
 ## 短描述（Short description）
 

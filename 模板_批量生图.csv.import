@@ -1,0 +1,19 @@
+[remap]
+
+importer="csv_translation"
+type="Translation"
+uid="uid://bbdwmgwl2tdxc"
+
+[deps]
+
+files=["res://模板_批量生图.负面提示词.translation", "res://模板_批量生图.输出图片名称.translation", "res://模板_批量生图.分类.translation", "res://模板_批量生图.标签.translation"]
+
+source_file="res://模板_批量生图.csv"
+dest_files=["res://模板_批量生图.负面提示词.translation", "res://模板_批量生图.输出图片名称.translation", "res://模板_批量生图.分类.translation", "res://模板_批量生图.标签.translation"]
+
+[params]
+
+compress=1
+delimiter=0
+unescape_keys=false
+unescape_translations=true

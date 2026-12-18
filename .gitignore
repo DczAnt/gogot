@@ -1,0 +1,14 @@
+# Godot 导入缓存（可再生）
+.godot/
+
+# 导出输出
+export/
+
+# 翻译缓存（由CSV生成）
+*.translation
+
+# 临时/系统文件
+*.log
+*.tmp
+Thumbs.db
+.DS_Store

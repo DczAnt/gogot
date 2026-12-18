@@ -1,0 +1,19 @@
+[remap]
+
+importer="csv_translation"
+type="Translation"
+uid="uid://b7pu8l0a5akcd"
+
+[deps]
+
+files=["res://批量生图_羊品种.负面提示词.translation", "res://批量生图_羊品种.输出图片名称.translation", "res://批量生图_羊品种.分类.translation", "res://批量生图_羊品种.标签.translation"]
+
+source_file="res://批量生图_羊品种.csv"
+dest_files=["res://批量生图_羊品种.负面提示词.translation", "res://批量生图_羊品种.输出图片名称.translation", "res://批量生图_羊品种.分类.translation", "res://批量生图_羊品种.标签.translation"]
+
+[params]
+
+compress=1
+delimiter=0
+unescape_keys=false
+unescape_translations=true

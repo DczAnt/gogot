@@ -1,0 +1,19 @@
+[remap]
+
+importer="csv_translation"
+type="Translation"
+uid="uid://cnybft7viq162"
+
+[deps]
+
+files=["res://批量生图_圈装饰.负面提示词.translation", "res://批量生图_圈装饰.输出图片名称.translation", "res://批量生图_圈装饰.分类.translation", "res://批量生图_圈装饰.标签.translation"]
+
+source_file="res://批量生图_圈装饰.csv"
+dest_files=["res://批量生图_圈装饰.负面提示词.translation", "res://批量生图_圈装饰.输出图片名称.translation", "res://批量生图_圈装饰.分类.translation", "res://批量生图_圈装饰.标签.translation"]
+
+[params]
+
+compress=1
+delimiter=0
+unescape_keys=false
+unescape_translations=true

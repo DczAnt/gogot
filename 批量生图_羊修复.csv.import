@@ -1,0 +1,19 @@
+[remap]
+
+importer="csv_translation"
+type="Translation"
+uid="uid://0oilcqbied67"
+
+[deps]
+
+files=["res://批量生图_羊修复.文件名.translation", "res://批量生图_羊修复.品阶.translation", "res://批量生图_羊修复.中文名.translation", "res://批量生图_羊修复.提示词.translation"]
+
+source_file="res://批量生图_羊修复.csv"
+dest_files=["res://批量生图_羊修复.文件名.translation", "res://批量生图_羊修复.品阶.translation", "res://批量生图_羊修复.中文名.translation", "res://批量生图_羊修复.提示词.translation"]
+
+[params]
+
+compress=1
+delimiter=0
+unescape_keys=false
+unescape_translations=true

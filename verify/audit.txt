@@ -1,0 +1,267 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+WARNING: Loaded resource as image file, this will not work on export: 'res://assets/props/sheep_a1.png'. Instead, import the image file as an Image resource and load it normally as a resource.
+   at: load_from_file (core/io/image.cpp:2780)
+   GDScript backtrace (most recent call first):
+       [0] _initialize (res://tools/audit_sheep.gd:18)
+WARNING: Loaded resource as image file, this will not work on export: 'res://assets/props/sheep_a10.png'. Instead, import the image file as an Image resource and load it normally as a resource.
+   at: load_from_file (core/io/image.cpp:2780)
+   GDScript backtrace (most recent call first):
+       [0] _initialize (res://tools/audit_sheep.gd:18)
+WARNING: Loaded resource as image file, this will not work on export: 'res://assets/props/sheep_a11.png'. Instead, import the image file as an Image resource and load it normally as a resource.
+   at: load_from_file (core/io/image.cpp:2780)
+   GDScript backtrace (most recent call first):
+       [0] _initialize (res://tools/audit_sheep.gd:18)
+WARNING: Loaded resource as image file, this will not work on export: 'res://assets/props/sheep_a12.png'. Instead, import the image file as an Image resource and load it normally as a resource.
+   at: load_from_file (core/io/image.cpp:2780)
+   GDScript backtrace (most recent call first):
+       [0] _initialize (res://tools/audit_sheep.gd:18)
+WARNING: Loaded resource as image file, this will not work on export: 'res://assets/props/sheep_a13.png'. Instead, import the image file as an Image resource and load it normally as a resource.
+   at: load_from_file (core/io/image.cpp:2780)
+   GDScript backtrace (most recent call first):
+       [0] _initialize (res://tools/audit_sheep.gd:18)
+WARNING: Loaded resource as image file, this will not work on export: 'res://assets/props/sheep_a14.png'. Instead, import the image file as an Image resource and load it normally as a resource.
+   at: load_from_file (core/io/image.cpp:2780)
+   GDScript backtrace (most recent call first):
+       [0] _initialize (res://tools/audit_sheep.gd:18)
+WARNING: Loaded resource as image file, this will not work on export: 'res://assets/props/sheep_a15.png'. Instead, import the image file as an Image resource and load it normally as a resource.
+   at: load_from_file (core/io/image.cpp:2780)
+   GDScript backtrace (most recent call first):
+       [0] _initialize (res://tools/audit_sheep.gd:18)
+WARNING: Loaded resource as image file, this will not work on export: 'res://assets/props/sheep_a16.png'. Instead, import the image file as an Image resource and load it normally as a resource.
+   at: load_from_file (core/io/image.cpp:2780)
+   GDScript backtrace (most recent call first):
+       [0] _initialize (res://tools/audit_sheep.gd:18)
+WARNING: Loaded resource as image file, this will not work on export: 'res://assets/props/sheep_a2.png'. Instead, import the image file as an Image resource and load it normally as a resource.
+   at: load_from_file (core/io/image.cpp:2780)
+   GDScript backtrace (most recent call first):
+       [0] _initialize (res://tools/audit_sheep.gd:18)
+WARNING: Loaded resource as image file, this will not work on export: 'res://assets/props/sheep_a3.png'. Instead, import the image file as an Image resource and load it normally as a resource.
+   at: load_from_file (core/io/image.cpp:2780)
+   GDScript backtrace (most recent call first):
+       [0] _initialize (res://tools/audit_sheep.gd:18)
+WARNING: Loaded resource as image file, this will not work on export: 'res://assets/props/sheep_a4.png'. Instead, import the image file as an Image resource and load it normally as a resource.
+   at: load_from_file (core/io/image.cpp:2780)
+   GDScript backtrace (most recent call first):
+       [0] _initialize (res://tools/audit_sheep.gd:18)
+WARNING: Loaded resource as image file, this will not work on export: 'res://assets/props/sheep_a5.png'. Instead, import the image file as an Image resource and load it normally as a resource.
+   at: load_from_file (core/io/image.cpp:2780)
+   GDScript backtrace (most recent call first):
+       [0] _initialize (res://tools/audit_sheep.gd:18)
+WARNING: Loaded resource as image file, this will not work on export: 'res://assets/props/sheep_a6.png'. Instead, import the image file as an Image resource and load it normally as a resource.
+   at: load_from_file (core/io/image.cpp:2780)
+   GDScript backtrace (most recent call first):
+       [0] _initialize (res://tools/audit_sheep.gd:18)
+WARNING: Loaded resource as image file, this will not work on export: 'res://assets/props/sheep_a7.png'. Instead, import the image file as an Image resource and load it normally as a resource.
+   at: load_from_file (core/io/image.cpp:2780)
+   GDScript backtrace (most recent call first):
+       [0] _initialize (res://tools/audit_sheep.gd:18)
+WARNING: Loaded resource as image file, this will not work on export: 'res://assets/props/sheep_a8.png'. Instead, import the image file as an Image resource and load it normally as a resource.
+   at: load_from_file (core/io/image.cpp:2780)
+   GDScript backtrace (most recent call first):
+       [0] _initialize (res://tools/audit_sheep.gd:18)
+WARNING: Loaded resource as image file, this will not work on export: 'res://assets/props/sheep_a9.png'. Instead, import the image file as an Image resource and load it normally as a resource.
+   at: load_from_file (core/io/image.cpp:2780)
+   GDScript backtrace (most recent call first):
+       [0] _initialize (res://tools/audit_sheep.gd:18)
+WARNING: Loaded resource as image file, this will not work on export: 'res://assets/props/sheep_b1.png'. Instead, import the image file as an Image resource and load it normally as a resource.
+   at: load_from_file (core/io/image.cpp:2780)
+   GDScript backtrace (most recent call first):
+       [0] _initialize (res://tools/audit_sheep.gd:18)
+WARNING: Loaded resource as image file, this will not work on export: 'res://assets/props/sheep_b10.png'. Instead, import the image file as an Image resource and load it normally as a resource.
+   at: load_from_file (core/io/image.cpp:2780)
+   GDScript backtrace (most recent call first):
+       [0] _initialize (res://tools/audit_sheep.gd:18)
+WARNING: Loaded resource as image file, this will not work on export: 'res://assets/props/sheep_b11.png'. Instead, import the image file as an Image resource and load it normally as a resource.
+   at: load_from_file (core/io/image.cpp:2780)
+   GDScript backtrace (most recent call first):
+       [0] _initialize (res://tools/audit_sheep.gd:18)
+WARNING: Loaded resource as image file, this will not work on export: 'res://assets/props/sheep_b12.png'. Instead, import the image file as an Image resource and load it normally as a resource.
+   at: load_from_file (core/io/image.cpp:2780)
+   GDScript backtrace (most recent call first):
+       [0] _initialize (res://tools/audit_sheep.gd:18)
+WARNING: Loaded resource as image file, this will not work on export: 'res://assets/props/sheep_b13.png'. Instead, import the image file as an Image resource and load it normally as a resource.
+   at: load_from_file (core/io/image.cpp:2780)
+   GDScript backtrace (most recent call first):
+       [0] _initialize (res://tools/audit_sheep.gd:18)
+WARNING: Loaded resource as image file, this will not work on export: 'res://assets/props/sheep_b14.png'. Instead, import the image file as an Image resource and load it normally as a resource.
+   at: load_from_file (core/io/image.cpp:2780)
+   GDScript backtrace (most recent call first):
+       [0] _initialize (res://tools/audit_sheep.gd:18)
+WARNING: Loaded resource as image file, this will not work on export: 'res://assets/props/sheep_b15.png'. Instead, import the image file as an Image resource and load it normally as a resource.
+   at: load_from_file (core/io/image.cpp:2780)
+   GDScript backtrace (most recent call first):
+       [0] _initialize (res://tools/audit_sheep.gd:18)
+WARNING: Loaded resource as image file, this will not work on export: 'res://assets/props/sheep_b16.png'. Instead, import the image file as an Image resource and load it normally as a resource.
+   at: load_from_file (core/io/image.cpp:2780)
+   GDScript backtrace (most recent call first):
+       [0] _initialize (res://tools/audit_sheep.gd:18)
+WARNING: Loaded resource as image file, this will not work on export: 'res://assets/props/sheep_b2.png'. Instead, import the image file as an Image resource and load it normally as a resource.
+   at: load_from_file (core/io/image.cpp:2780)
+   GDScript backtrace (most recent call first):
+       [0] _initialize (res://tools/audit_sheep.gd:18)
+WARNING: Loaded resource as image file, this will not work on export: 'res://assets/props/sheep_b3.png'. Instead, import the image file as an Image resource and load it normally as a resource.
+   at: load_from_file (core/io/image.cpp:2780)
+   GDScript backtrace (most recent call first):
+       [0] _initialize (res://tools/audit_sheep.gd:18)
+WARNING: Loaded resource as image file, this will not work on export: 'res://assets/props/sheep_b4.png'. Instead, import the image file as an Image resource and load it normally as a resource.
+   at: load_from_file (core/io/image.cpp:2780)
+   GDScript backtrace (most recent call first):
+       [0] _initialize (res://tools/audit_sheep.gd:18)
+WARNING: Loaded resource as image file, this will not work on export: 'res://assets/props/sheep_b5.png'. Instead, import the image file as an Image resource and load it normally as a resource.
+   at: load_from_file (core/io/image.cpp:2780)
+   GDScript backtrace (most recent call first):
+       [0] _initialize (res://tools/audit_sheep.gd:18)
+WARNING: Loaded resource as image file, this will not work on export: 'res://assets/props/sheep_b6.png'. Instead, import the image file as an Image resource and load it normally as a resource.
+   at: load_from_file (core/io/image.cpp:2780)
+   GDScript backtrace (most recent call first):
+       [0] _initialize (res://tools/audit_sheep.gd:18)
+WARNING: Loaded resource as image file, this will not work on export: 'res://assets/props/sheep_b7.png'. Instead, import the image file as an Image resource and load it normally as a resource.
+   at: load_from_file (core/io/image.cpp:2780)
+   GDScript backtrace (most recent call first):
+       [0] _initialize (res://tools/audit_sheep.gd:18)
+WARNING: Loaded resource as image file, this will not work on export: 'res://assets/props/sheep_b8.png'. Instead, import the image file as an Image resource and load it normally as a resource.
+   at: load_from_file (core/io/image.cpp:2780)
+   GDScript backtrace (most recent call first):
+       [0] _initialize (res://tools/audit_sheep.gd:18)
+WARNING: Loaded resource as image file, this will not work on export: 'res://assets/props/sheep_b9.png'. Instead, import the image file as an Image resource and load it normally as a resource.
+   at: load_from_file (core/io/image.cpp:2780)
+   GDScript backtrace (most recent call first):
+       [0] _initialize (res://tools/audit_sheep.gd:18)
+WARNING: Loaded resource as image file, this will not work on export: 'res://assets/props/sheep_c1.png'. Instead, import the image file as an Image resource and load it normally as a resource.
+   at: load_from_file (core/io/image.cpp:2780)
+   GDScript backtrace (most recent call first):
+       [0] _initialize (res://tools/audit_sheep.gd:18)
+WARNING: Loaded resource as image file, this will not work on export: 'res://assets/props/sheep_c10.png'. Instead, import the image file as an Image resource and load it normally as a resource.
+   at: load_from_file (core/io/image.cpp:2780)
+   GDScript backtrace (most recent call first):
+       [0] _initialize (res://tools/audit_sheep.gd:18)
+WARNING: Loaded resource as image file, this will not work on export: 'res://assets/props/sheep_c11.png'. Instead, import the image file as an Image resource and load it normally as a resource.
+   at: load_from_file (core/io/image.cpp:2780)
+   GDScript backtrace (most recent call first):
+       [0] _initialize (res://tools/audit_sheep.gd:18)
+WARNING: Loaded resource as image file, this will not work on export: 'res://assets/props/sheep_c12.png'. Instead, import the image file as an Image resource and load it normally as a resource.
+   at: load_from_file (core/io/image.cpp:2780)
+   GDScript backtrace (most recent call first):
+       [0] _initialize (res://tools/audit_sheep.gd:18)
+WARNING: Loaded resource as image file, this will not work on export: 'res://assets/props/sheep_c13.png'. Instead, import the image file as an Image resource and load it normally as a resource.
+   at: load_from_file (core/io/image.cpp:2780)
+   GDScript backtrace (most recent call first):
+       [0] _initialize (res://tools/audit_sheep.gd:18)
+WARNING: Loaded resource as image file, this will not work on export: 'res://assets/props/sheep_c14.png'. Instead, import the image file as an Image resource and load it normally as a resource.
+   at: load_from_file (core/io/image.cpp:2780)
+   GDScript backtrace (most recent call first):
+       [0] _initialize (res://tools/audit_sheep.gd:18)
+WARNING: Loaded resource as image file, this will not work on export: 'res://assets/props/sheep_c15.png'. Instead, import the image file as an Image resource and load it normally as a resource.
+   at: load_from_file (core/io/image.cpp:2780)
+   GDScript backtrace (most recent call first):
+       [0] _initialize (res://tools/audit_sheep.gd:18)
+WARNING: Loaded resource as image file, this will not work on export: 'res://assets/props/sheep_c16.png'. Instead, import the image file as an Image resource and load it normally as a resource.
+   at: load_from_file (core/io/image.cpp:2780)
+   GDScript backtrace (most recent call first):
+       [0] _initialize (res://tools/audit_sheep.gd:18)
+WARNING: Loaded resource as image file, this will not work on export: 'res://assets/props/sheep_c2.png'. Instead, import the image file as an Image resource and load it normally as a resource.
+   at: load_from_file (core/io/image.cpp:2780)
+   GDScript backtrace (most recent call first):
+       [0] _initialize (res://tools/audit_sheep.gd:18)
+WARNING: Loaded resource as image file, this will not work on export: 'res://assets/props/sheep_c3.png'. Instead, import the image file as an Image resource and load it normally as a resource.
+   at: load_from_file (core/io/image.cpp:2780)
+   GDScript backtrace (most recent call first):
+       [0] _initialize (res://tools/audit_sheep.gd:18)
+WARNING: Loaded resource as image file, this will not work on export: 'res://assets/props/sheep_c4.png'. Instead, import the image file as an Image resource and load it normally as a resource.
+   at: load_from_file (core/io/image.cpp:2780)
+   GDScript backtrace (most recent call first):
+       [0] _initialize (res://tools/audit_sheep.gd:18)
+WARNING: Loaded resource as image file, this will not work on export: 'res://assets/props/sheep_c5.png'. Instead, import the image file as an Image resource and load it normally as a resource.
+   at: load_from_file (core/io/image.cpp:2780)
+   GDScript backtrace (most recent call first):
+       [0] _initialize (res://tools/audit_sheep.gd:18)
+WARNING: Loaded resource as image file, this will not work on export: 'res://assets/props/sheep_c6.png'. Instead, import the image file as an Image resource and load it normally as a resource.
+   at: load_from_file (core/io/image.cpp:2780)
+   GDScript backtrace (most recent call first):
+       [0] _initialize (res://tools/audit_sheep.gd:18)
+WARNING: Loaded resource as image file, this will not work on export: 'res://assets/props/sheep_c7.png'. Instead, import the image file as an Image resource and load it normally as a resource.
+   at: load_from_file (core/io/image.cpp:2780)
+   GDScript backtrace (most recent call first):
+       [0] _initialize (res://tools/audit_sheep.gd:18)
+WARNING: Loaded resource as image file, this will not work on export: 'res://assets/props/sheep_c8.png'. Instead, import the image file as an Image resource and load it normally as a resource.
+   at: load_from_file (core/io/image.cpp:2780)
+   GDScript backtrace (most recent call first):
+       [0] _initialize (res://tools/audit_sheep.gd:18)
+WARNING: Loaded resource as image file, this will not work on export: 'res://assets/props/sheep_c9.png'. Instead, import the image file as an Image resource and load it normally as a resource.
+   at: load_from_file (core/io/image.cpp:2780)
+   GDScript backtrace (most recent call first):
+       [0] _initialize (res://tools/audit_sheep.gd:18)
+WARNING: Loaded resource as image file, this will not work on export: 'res://assets/props/sheep_s1.png'. Instead, import the image file as an Image resource and load it normally as a resource.
+   at: load_from_file (core/io/image.cpp:2780)
+   GDScript backtrace (most recent call first):
+       [0] _initialize (res://tools/audit_sheep.gd:18)
+WARNING: Loaded resource as image file, this will not work on export: 'res://assets/props/sheep_s10.png'. Instead, import the image file as an Image resource and load it normally as a resource.
+   at: load_from_file (core/io/image.cpp:2780)
+   GDScript backtrace (most recent call first):
+       [0] _initialize (res://tools/audit_sheep.gd:18)
+WARNING: Loaded resource as image file, this will not work on export: 'res://assets/props/sheep_s11.png'. Instead, import the image file as an Image resource and load it normally as a resource.
+   at: load_from_file (core/io/image.cpp:2780)
+   GDScript backtrace (most recent call first):
+       [0] _initialize (res://tools/audit_sheep.gd:18)
+WARNING: Loaded resource as image file, this will not work on export: 'res://assets/props/sheep_s12.png'. Instead, import the image file as an Image resource and load it normally as a resource.
+   at: load_from_file (core/io/image.cpp:2780)
+   GDScript backtrace (most recent call first):
+       [0] _initialize (res://tools/audit_sheep.gd:18)
+WARNING: Loaded resource as image file, this will not work on export: 'res://assets/props/sheep_s13.png'. Instead, import the image file as an Image resource and load it normally as a resource.
+   at: load_from_file (core/io/image.cpp:2780)
+   GDScript backtrace (most recent call first):
+       [0] _initialize (res://tools/audit_sheep.gd:18)
+WARNING: Loaded resource as image file, this will not work on export: 'res://assets/props/sheep_s14.png'. Instead, import the image file as an Image resource and load it normally as a resource.
+   at: load_from_file (core/io/image.cpp:2780)
+   GDScript backtrace (most recent call first):
+       [0] _initialize (res://tools/audit_sheep.gd:18)
+WARNING: Loaded resource as image file, this will not work on export: 'res://assets/props/sheep_s15.png'. Instead, import the image file as an Image resource and load it normally as a resource.
+   at: load_from_file (core/io/image.cpp:2780)
+   GDScript backtrace (most recent call first):
+       [0] _initialize (res://tools/audit_sheep.gd:18)
+WARNING: Loaded resource as image file, this will not work on export: 'res://assets/props/sheep_s16.png'. Instead, import the image file as an Image resource and load it normally as a resource.
+   at: load_from_file (core/io/image.cpp:2780)
+   GDScript backtrace (most recent call first):
+       [0] _initialize (res://tools/audit_sheep.gd:18)
+WARNING: Loaded resource as image file, this will not work on export: 'res://assets/props/sheep_s2.png'. Instead, import the image file as an Image resource and load it normally as a resource.
+   at: load_from_file (core/io/image.cpp:2780)
+   GDScript backtrace (most recent call first):
+       [0] _initialize (res://tools/audit_sheep.gd:18)
+WARNING: Loaded resource as image file, this will not work on export: 'res://assets/props/sheep_s3.png'. Instead, import the image file as an Image resource and load it normally as a resource.
+   at: load_from_file (core/io/image.cpp:2780)
+   GDScript backtrace (most recent call first):
+       [0] _initialize (res://tools/audit_sheep.gd:18)
+WARNING: Loaded resource as image file, this will not work on export: 'res://assets/props/sheep_s4.png'. Instead, import the image file as an Image resource and load it normally as a resource.
+   at: load_from_file (core/io/image.cpp:2780)
+   GDScript backtrace (most recent call first):
+       [0] _initialize (res://tools/audit_sheep.gd:18)
+WARNING: Loaded resource as image file, this will not work on export: 'res://assets/props/sheep_s5.png'. Instead, import the image file as an Image resource and load it normally as a resource.
+   at: load_from_file (core/io/image.cpp:2780)
+   GDScript backtrace (most recent call first):
+       [0] _initialize (res://tools/audit_sheep.gd:18)
+WARNING: Loaded resource as image file, this will not work on export: 'res://assets/props/sheep_s6.png'. Instead, import the image file as an Image resource and load it normally as a resource.
+   at: load_from_file (core/io/image.cpp:2780)
+   GDScript backtrace (most recent call first):
+       [0] _initialize (res://tools/audit_sheep.gd:18)
+WARNING: Loaded resource as image file, this will not work on export: 'res://assets/props/sheep_s7.png'. Instead, import the image file as an Image resource and load it normally as a resource.
+   at: load_from_file (core/io/image.cpp:2780)
+   GDScript backtrace (most recent call first):
+       [0] _initialize (res://tools/audit_sheep.gd:18)
+WARNING: Loaded resource as image file, this will not work on export: 'res://assets/props/sheep_s8.png'. Instead, import the image file as an Image resource and load it normally as a resource.
+   at: load_from_file (core/io/image.cpp:2780)
+   GDScript backtrace (most recent call first):
+       [0] _initialize (res://tools/audit_sheep.gd:18)
+WARNING: Loaded resource as image file, this will not work on export: 'res://assets/props/sheep_s9.png'. Instead, import the image file as an Image resource and load it normally as a resource.
+   at: load_from_file (core/io/image.cpp:2780)
+   GDScript backtrace (most recent call first):
+       [0] _initialize (res://tools/audit_sheep.gd:18)
+WARNING: Loaded resource as image file, this will not work on export: 'res://assets/props/sheep_static.png'. Instead, import the image file as an Image resource and load it normally as a resource.
+   at: load_from_file (core/io/image.cpp:2780)
+   GDScript backtrace (most recent call first):
+       [0] _initialize (res://tools/audit_sheep.gd:18)
+AUDIT total=65 bad=4
+AUDIT bad sheep_a7.png op=34 ratio=0.03
+AUDIT bad sheep_b1.png op=7 ratio=0.01
+AUDIT bad sheep_b7.png op=32 ratio=0.03
+AUDIT bad sheep_s10.png op=59 ratio=0.05

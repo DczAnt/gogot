@@ -60,4 +60,7 @@ func toggle() -> void:
 	if f != null:
 		f.store_string(lang)
 		f.close()
+	var eco := get_tree().root.get_node_or_null("Economy")
+	if eco != null and eco.has_method("reload_news"):
+		eco.reload_news()
 	get_tree().reload_current_scene()

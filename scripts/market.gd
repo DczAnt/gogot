@@ -184,7 +184,7 @@ func _build() -> void:
 	var gnames := ["羊", "羊毛", "牧区"]
 	for g in range(3):
 		var gl := Label.new()
-		gl.text = gnames[g]
+		gl.text = I18n.t(gnames[g])
 		gl.size_flags_horizontal = Control.SIZE_EXPAND_FILL
 		gl.custom_minimum_size = Vector2(0, 20)
 		_txt(gl, 12, UI.DARK)

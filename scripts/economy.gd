@@ -94,7 +94,10 @@ var news_bank: Array = []  # 搞笑羊新闻库(1000+)
 var ach_done := {}  # 里程碑已领取
 
 func _load_news() -> void:
-	var f := FileAccess.open("res://news_bank.txt", FileAccess.READ)
+	var path := "res://news_bank.txt"
+	if I18n.lang == "en" and ResourceLoader.exists("res://i18n_news_en.txt"):
+		path = "res://i18n_news_en.txt"
+	var f := FileAccess.open(path, FileAccess.READ)
 	if f == null:
 		return
 	while not f.eof_reached():
@@ -102,6 +105,12 @@ func _load_news() -> void:
 		if l != "":
 			news_bank.append(l)
 	f.close()
+
+func reload_news() -> void:
+	news_bank = []
+	_load_news()
+	news_feed = []
+	news_feed.insert(0, I18n.t("第%d天 📰 市场开张，低买高卖才是王道！") % 1)
 
 func tier_price(ti: int) -> float:
 	var s := 0.0
@@ -209,13 +218,13 @@ func trade_tier(ti: int, side: String, qty: int) -> void:
 				unlock_breed(bn)
 				got = bn
 		if not _assign_breeds(breeds):
-			event_happened.emit("牧区已满，先扩地/升级再买羊")
+			event_happened.emit(I18n.t("牧区已满，先扩地/升级再买羊"))
 			return
 		money -= p * qty
 		t_hold[ti] += qty
 		if got != "":
 			sheep_bought.emit(got)
-		event_happened.emit("买到 %s 品阶羊%s，解锁图鉴" % ["CBAS"[ti], "·" + got if got != "" else ""])
+		event_happened.emit(I18n.t("买到 %s 品阶羊%s，解锁图鉴") % ["CBAS"[ti], "·" + got if got != "" else ""])
 	_check_ach()
 	money_changed.emit(money)
 
@@ -231,10 +240,10 @@ func buy_breed(nm: String) -> void:
 	var ti := breed_tier_of(nm)
 	var p := tier_price(ti)
 	if money < p:
-		event_happened.emit("金币不足，买不起 %s（需%d）" % [nm, int(p)])
+		event_happened.emit(I18n.t("金币不足，买不起 %s（需%d）") % [nm, int(p)])
 		return
 	if not _place_one(nm):
-		event_happened.emit("牧区已满，先扩地/升级再买羊")
+		event_happened.emit(I18n.t("牧区已满，先扩地/升级再买羊"))
 		return
 	money -= p
 	t_hold[ti] = int(t_hold[ti]) + 1
@@ -242,7 +251,7 @@ func buy_breed(nm: String) -> void:
 	_sync()
 	money_changed.emit(money)
 	sheep_bought.emit(nm)
-	event_happened.emit("买到 %s，图鉴解锁" % nm)
+	event_happened.emit(I18n.t("买到 %s，图鉴解锁") % nm)
 
 func _load_enc() -> void:
 	enc_tier = []
@@ -346,7 +355,7 @@ func _ready() -> void:
 	var ft := get_tree().create_timer(FAST_SECONDS)
 	ft.timeout.connect(_on_fast)
 	# 启动必来一条市场消息，偶发奇遇
-	news_feed.insert(0, "第1天 📰 市场开张，低买高卖才是王道！")
+	news_feed.insert(0, I18n.t("第%d天 📰 市场开张，低买高卖才是王道！") % 1)
 	if _rng.randf() < 0.3:
 		_make_offer()
 		offer_changed.emit()
@@ -366,7 +375,7 @@ func _on_fast() -> void:
 	price_changed.emit()
 	# 高频推送搞笑新闻
 	if not news_bank.is_empty() and _rng.randf() < 0.25:
-		news_feed.insert(0, "第%d天 " % day + news_bank[_rng.randi() % news_bank.size()])
+		news_feed.insert(0, (I18n.t("第%d天 ") % day) + news_bank[_rng.randi() % news_bank.size()])
 		if news_feed.size() > 40:
 			news_feed.pop_back()
 	var ft := get_tree().create_timer(FAST_SECONDS)
@@ -473,10 +482,10 @@ func market_tick() -> void:
 		if m_man == 0:
 			for nm0 in m_names:
 				m_prices[nm0] *= 0.8
-			event_happened.emit("💥 泡沫破裂！全板块崩盘，抄底或割肉？")
+			event_happened.emit(I18n.t("💥 泡沫破裂！全板块崩盘，抄底或割肉？"))
 	elif _rng.randf() < 0.03:
 		m_man = _rng.randi_range(8, 15)
-		event_happened.emit("🚀 羊牛来了！狂热期价格飞涨，小心回调")
+		event_happened.emit(I18n.t("🚀 羊牛来了！狂热期价格飞涨，小心回调"))
 	for nm in m_names:
 		var ti: int = "cbas".find(nm[6])
 		var base: float = m_base[nm]
@@ -506,8 +515,8 @@ func market_tick() -> void:
 			for nm2 in m_names:
 				if "cbas".find(nm2[6]) == int(n.ti):
 					m_mom[nm2] += mom2
-		event_happened.emit("📰 " + str(n.t))
-		news_feed.insert(0, "第%d天 " % day + str(n.t))
+		event_happened.emit("📰 " + I18n.t(str(n.t)))
+		news_feed.insert(0, (I18n.t("第%d天 ") % day) + I18n.t(str(n.t)))
 		if news_feed.size() > 40:
 			news_feed.pop_back()
 	# 品阶行情历史+品阶挂单撮合
@@ -655,7 +664,7 @@ func maybe_event() -> void:
 			9:
 				lambs.append(GROW_DAYS)
 				last_event = "配种旺季，多产一只羔"
-		event_happened.emit(last_event)
+		event_happened.emit(I18n.t(last_event))
 	price_mult += (1.0 - price_mult) * 0.1
 
 # 里程碑/成就：一次性达成发奖励
@@ -688,7 +697,7 @@ func _check_ach() -> void:
 			ach_done[id] = true
 			money += float(a.reward)
 			money_changed.emit(money)
-			event_happened.emit("🏆 成就达成：%s +%.0f金" % [a.t, float(a.reward)])
+			event_happened.emit(I18n.t("🏆 成就达成：%s +%.0f金") % [I18n.t(a.t), float(a.reward)])
 
 const SAVE_PATH := "user://gogot_save.json"
 
@@ -715,7 +724,7 @@ func save_game() -> bool:
 		return false
 	f.store_string(JSON.stringify(data))
 	f.close()
-	event_happened.emit("游戏已保存")
+	event_happened.emit(I18n.t("游戏已保存"))
 	return true
 
 func load_game() -> bool:
@@ -791,9 +800,9 @@ func load_game() -> bool:
 				wool_tier[ti] = w0[ti] + (wool_tier[ti] - w0[ti]) * OFFLINE_RATE
 			wool_silk = w0[3] + (wool_silk - w0[3]) * OFFLINE_RATE
 			var gain: float = (wool_tier[0] + wool_tier[1] + wool_tier[2] + wool_silk) - (w0[0] + w0[1] + w0[2] + w0[3])
-			event_happened.emit("离线%d天(收益80%%)，产毛+%.0f，现金%d" % [od, gain, int(money)])
+			event_happened.emit(I18n.t("离线%d天(收益80%%)，产毛+%.0f，现金%d") % [od, gain, int(money)])
 	_sync()
 	money_changed.emit(money)
 	state_loaded.emit()
-	event_happened.emit("读档完成")
+	event_happened.emit(I18n.t("读档完成"))
 	return true

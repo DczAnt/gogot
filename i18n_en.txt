@@ -165,3 +165,52 @@ EN	中文
 长毛+角，稀有叠稀有。	Long wool plus horns, rare on rare.
 黑金配色，全场最贵。	Black-gold colorway, priciest of all.
 银长毛，月光骑士。	Silver longwool, the moon knight.
+羊	Sheep
+羊毛	Wool
+牧区	Pastures
+第%d天 	Day %d 
+第%d天 📰 市场开张，低买高卖才是王道！	Day %d 📰 Market opens! Buy low, sell high!
+牧区已满，先扩地/升级再买羊	Pasture full! Expand land or upgrade first.
+买到 %s 品阶羊%s，解锁图鉴	Bought %s-tier sheep%s, codex unlocked!
+金币不足，买不起 %s（需%d）	Not enough coins for %s (need %d).
+买到 %s，图鉴解锁	Bought %s, codex unlocked!
+💥 泡沫破裂！全板块崩盘，抄底或割肉？	💥 Bubble burst! Market crashes - buy the dip or cut losses?
+🚀 羊牛来了！狂热期价格飞涨，小心回调	🚀 Sheep-bull market! Prices soaring, watch for a correction.
+🏆 成就达成：%s +%.0f金	🏆 Achievement: %s +%.0f gold
+游戏已保存	Game saved.
+读档完成	Save loaded.
+离线%d天(收益80%%)，产毛+%.0f，现金%d	Offline %d days (80%% yield): wool +%.0f, cash %d
+狼袭！丢失 %d 只羊	Wolf attack! Lost %d sheep.
+疾病爆发，羊群健康下降	Disease outbreak; flock health down.
+市场暴涨！羊价×2	Market surge! Sheep price x2.
+市场饱和，羊价×0.5	Market saturated; sheep price x0.5.
+游客来访 +150 金	Visitors arrived! +150 gold.
+风调雨顺，繁殖加快	Great weather; breeding faster.
+狼群出没，萨福克丢 1 只	Wolf pack spotted; lost 1 Suffolk.
+商人高价收购 +300 金	Merchant pays premium: +300 gold.
+羊毛节预热，C羊毛库存 +5	Wool festival warm-up: C wool +5.
+配种旺季，多产一只羔	Breeding season: one extra lamb.
+羊群达到10只	Flock of 10
+羊群达到50只	Flock of 50
+羊群达到200只	Flock of 200
+资产达到1万	10k wealth
+资产达到5万	50k wealth
+拥有8块牧区	8 pastures owned
+图鉴解锁32品种	32 breeds in codex
+图鉴集齐64品种	Codex complete (64)
+某网红直播'羊了个羊'联动，C羊被炒成通关符！C价↑	A streamer collab turns C sheep into a lucky charm! C up
+村口大黄狗代言'牧羊犬概念股'，全板块波动加大	The village dog endorses herding concept stocks; volatility rises
+迪拜王子放话要收藏S羊，S价飙升！	A Dubai prince wants to collect S sheep; S soars!
+狼群出没！S羊受惊踩踏，S价跳水	Wolf pack! S sheep stampede; S dives
+羊毛纺织厂订单暴增，全板块↑	Wool mill orders surge; whole market up
+瘟疫传闻（已被辟谣），A羊先跌为敬	Plague rumor (denied); A dips first
+神秘庄家建仓B羊，散户纷纷跟风	A mystery whale builds a B position; retail follows
+割韭菜实录：追高者被套牢，板块剧烈震荡	Chasers get trapped; sector swings hard
+出口开放！A羊迎来海外订单↑	Exports open; A gets overseas orders
+节日备货季，全板块小幅上涨	Holiday stock-up season; market ticks up
+金色羊目击报告流出，S羊限量预期升温	Golden sheep sightings leak; S scarcity buzz
+饲料涨价，养殖成本上升，全板块承压	Feed costs rise; market under pressure
+羊贩子恶意砸盘，C羊下跌	Dealers dump stock; C falls
+'opy to 中国羊'概念发酵，资金涌入	"opy-to-China-sheep" concept heats up; inflows rush in
+黑脸羊选美夺冠，B羊 popularity 上涨	Blackface wins beauty pageant; B popularity up
+长毛羊纺织技术突破，S羊长毛款大涨	Longwool textile breakthrough; S longwool surges

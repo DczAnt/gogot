@@ -25,6 +25,6 @@ textures/canvas_textures/default_texture_filter=0
 
 [autoload]
 
+I18n="*res://scripts/i18n.gd"
 Economy="*res://scripts/economy.gd"
 Audio="*res://scripts/audio.gd"
-I18n="*res://scripts/i18n.gd"

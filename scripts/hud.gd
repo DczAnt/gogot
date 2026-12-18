@@ -56,11 +56,11 @@ func _build_topbar() -> void:
 	var sp := Control.new()
 	sp.size_flags_horizontal = Control.SIZE_EXPAND_FILL
 	hb.add_child(sp)
-	_hbtn(hb, "市场", UI.BROWN, _toggle_panel)
-	_hbtn(hb, "图鉴", UI.BROWN, _open_codex)
-	_hbtn(hb, "帮助", UI.BROWN, _toggle_help)
-	_hbtn(hb, "存档", UI.BROWN, func(): Economy.save_game())
-	_hbtn(hb, "读档", UI.BROWN, func(): Economy.load_game(); _refresh())
+	_hbtn(hb, I18n.t("市场"), UI.BROWN, _toggle_panel)
+	_hbtn(hb, I18n.t("图鉴"), UI.BROWN, _open_codex)
+	_hbtn(hb, I18n.t("帮助"), UI.BROWN, _toggle_help)
+	_hbtn(hb, I18n.t("存档"), UI.BROWN, func(): Economy.save_game())
+	_hbtn(hb, I18n.t("读档"), UI.BROWN, func(): Economy.load_game(); _refresh())
 	_hbtn(hb, I18n.t("EN"), UI.BROWN, func(): I18n.toggle())
 
 func _toggle_panel() -> void:
@@ -102,7 +102,7 @@ func _refresh() -> void:
 	money_l.text = "%d" % int(Economy.money)
 	day_l.text = I18n.t("第%d天 %s") % [Economy.day, I18n.t(sn[Economy.season()])]
 	if Economy.last_event != "":
-		event_l.text = Economy.last_event
+		event_l.text = I18n.t(Economy.last_event)
 
 func _show_bought(nm: String) -> void:
 	if buy_pop == null:
